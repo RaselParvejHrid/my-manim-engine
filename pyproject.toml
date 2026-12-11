@@ -1,0 +1,27 @@
+
+[project]
+name = "math-video-pipeline"
+version = "0.1.0"
+description = "A Python pipeline for generating mathematical videos with Manim and processing audio with DeepFilterNet."
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "deepfilternet[soundfile]==0.5.6",
+    "manim>=0.18.1",
+    "numpy",
+    "torch==2.5.1",
+    "torchaudio==2.5.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchaudio = { index = "pytorch-cpu" }

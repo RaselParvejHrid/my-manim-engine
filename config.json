@@ -1,0 +1,47 @@
+{
+    "paths": {
+        "audio_input_file": "audio_path.txt",
+        "output_directory": "output"
+    },
+    "denoise": {
+        "output_filename": "audio_clean.wav"
+    },
+    "video": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "quality": "high",
+        "output_filename": "final_video.mp4",
+        "animation_filename": "animation.py",
+        "scene_class": "MathVideo"
+    },
+    "overlay": {
+        "english_title": "The Curve That Draws Itself",
+        "bangla_title": "একটি হাইপোট্রকয়েড (Hypotrochoid)",
+        "branding_text": "Facebook and YouTube:\n@RaselParvejHrid",
+        "english_font": "Arial",
+        "bangla_font": "SolaimanLipi",
+        "branding_font": "Arial",
+        "english_font_size": 54,
+        "bangla_font_size": 48,
+        "branding_font_size": 30,
+        "title_color": "#FFFFFF",
+        "branding_color": "#FFFFFF",
+        "outline_color": "#000000",
+        "outline_width": 2,
+        "top_margin": 180,
+        "bangla_gap": 25,
+        "branding_movement": {
+            "interval_seconds": 3,
+            "vertical_positions": [
+                1480,
+                1560,
+                1640,
+                1520,
+                1600
+            ],
+            "safe_top": 1400,
+            "safe_bottom": 1670
+        }
+    }
+}
